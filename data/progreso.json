@@ -1,7 +1,7 @@
 {
  "version": 1,
  "nombre": "Macarita🌸",
- "estrellas": 551,
+ "estrellas": 561,
  "cajas": {
   "10x6": {
    "caja": 3,
@@ -185,14 +185,14 @@
   },
   "4x4": {
    "caja": 1,
-   "ultima": 1792375688389,
-   "aciertos": 4,
+   "ultima": 1796082159686,
+   "aciertos": 5,
    "fallos": 1
   },
   "4x8": {
    "caja": 1,
-   "ultima": 1792375716418,
-   "aciertos": 4,
+   "ultima": 1796082129672,
+   "aciertos": 5,
    "fallos": 1
   },
   "4x5": {
@@ -203,8 +203,8 @@
   },
   "4x7": {
    "caja": 2,
-   "ultima": 1792375704668,
-   "aciertos": 4,
+   "ultima": 1796082106690,
+   "aciertos": 5,
    "fallos": 0
   },
   "4x2": {
@@ -215,8 +215,8 @@
   },
   "4x9": {
    "caja": 2,
-   "ultima": 1792375677472,
-   "aciertos": 4,
+   "ultima": 1796082147069,
+   "aciertos": 5,
    "fallos": 1
   },
   "4x3": {
@@ -232,9 +232,9 @@
    "fallos": 0
   },
   "4x6": {
-   "caja": 2,
-   "ultima": 1792375664256,
-   "aciertos": 4,
+   "caja": 3,
+   "ultima": 1796082116989,
+   "aciertos": 5,
    "fallos": 0
   },
   "4x10": {
@@ -442,33 +442,33 @@
    "fallos": 0
   },
   "2x4": {
-   "caja": 1,
-   "ultima": 1792375019885,
-   "aciertos": 1,
+   "caja": 2,
+   "ultima": 1796082069583,
+   "aciertos": 2,
    "fallos": 0
   },
   "2x7": {
-   "caja": 1,
-   "ultima": 1792375040780,
-   "aciertos": 1,
+   "caja": 2,
+   "ultima": 1796082110940,
+   "aciertos": 2,
    "fallos": 0
   },
   "2x9": {
-   "caja": 1,
-   "ultima": 1792375051863,
-   "aciertos": 1,
+   "caja": 2,
+   "ultima": 1796082074025,
+   "aciertos": 2,
    "fallos": 0
   },
   "2x8": {
    "caja": 1,
-   "ultima": 1792375058779,
-   "aciertos": 1,
+   "ultima": 1796082187099,
+   "aciertos": 2,
    "fallos": 0
   },
   "2x6": {
-   "caja": 2,
-   "ultima": 1792375064762,
-   "aciertos": 1,
+   "caja": 3,
+   "ultima": 1796082164835,
+   "aciertos": 2,
    "fallos": 0
   },
   "5x6": {
@@ -522,7 +522,7 @@
  ],
  "racha": {
   "dias": 1,
-  "ultimoDia": "2026-10-18"
+  "ultimoDia": "2026-11-30"
  },
  "historial": {
   "2026-10-09": {
@@ -540,10 +540,14 @@
   "2026-10-18": {
    "preguntas": 241,
    "aciertos": 233
+  },
+  "2026-11-30": {
+   "preguntas": 10,
+   "aciertos": 10
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1792378388463
+ "actualizado": 1796082187902
 }
