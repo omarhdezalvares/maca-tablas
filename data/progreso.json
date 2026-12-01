@@ -1,7 +1,7 @@
 {
  "version": 1,
  "nombre": "Macarita🌸",
- "estrellas": 561,
+ "estrellas": 562,
  "cajas": {
   "10x6": {
    "caja": 3,
@@ -184,9 +184,9 @@
    "fallos": 0
   },
   "4x4": {
-   "caja": 1,
-   "ultima": 1796082159686,
-   "aciertos": 5,
+   "caja": 2,
+   "ultima": 1796169486097,
+   "aciertos": 6,
    "fallos": 1
   },
   "4x8": {
@@ -521,8 +521,8 @@
   8
  ],
  "racha": {
-  "dias": 1,
-  "ultimoDia": "2026-11-30"
+  "dias": 2,
+  "ultimoDia": "2026-12-01"
  },
  "historial": {
   "2026-10-09": {
@@ -544,10 +544,14 @@
   "2026-11-30": {
    "preguntas": 10,
    "aciertos": 10
+  },
+  "2026-12-01": {
+   "preguntas": 1,
+   "aciertos": 1
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1796082187902
+ "actualizado": 1796169495630
 }
