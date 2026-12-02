@@ -1,7 +1,7 @@
 {
  "version": 1,
  "nombre": "Macarita🌸",
- "estrellas": 562,
+ "estrellas": 572,
  "cajas": {
   "10x6": {
    "caja": 3,
@@ -53,8 +53,8 @@
   },
   "5x4": {
    "caja": 2,
-   "ultima": 1792375873904,
-   "aciertos": 5,
+   "ultima": 1796169623468,
+   "aciertos": 6,
    "fallos": 1
   },
   "1x8": {
@@ -191,8 +191,8 @@
   },
   "4x8": {
    "caja": 1,
-   "ultima": 1796082129672,
-   "aciertos": 5,
+   "ultima": 1796169522409,
+   "aciertos": 6,
    "fallos": 1
   },
   "4x5": {
@@ -208,9 +208,9 @@
    "fallos": 0
   },
   "4x2": {
-   "caja": 2,
-   "ultima": 1792375744915,
-   "aciertos": 4,
+   "caja": 3,
+   "ultima": 1796169610269,
+   "aciertos": 5,
    "fallos": 1
   },
   "4x9": {
@@ -220,9 +220,9 @@
    "fallos": 1
   },
   "4x3": {
-   "caja": 2,
-   "ultima": 1792375737016,
-   "aciertos": 5,
+   "caja": 3,
+   "ultima": 1796169541675,
+   "aciertos": 6,
    "fallos": 1
   },
   "4x1": {
@@ -269,8 +269,8 @@
   },
   "6x7": {
    "caja": 2,
-   "ultima": 1792376499924,
-   "aciertos": 6,
+   "ultima": 1796169603803,
+   "aciertos": 7,
    "fallos": 1
   },
   "6x1": {
@@ -317,8 +317,8 @@
   },
   "6x9": {
    "caja": 2,
-   "ultima": 1792376522621,
-   "aciertos": 6,
+   "ultima": 1796169588722,
+   "aciertos": 7,
    "fallos": 0
   },
   "7x5": {
@@ -460,9 +460,9 @@
    "fallos": 0
   },
   "2x8": {
-   "caja": 1,
-   "ultima": 1796082187099,
-   "aciertos": 2,
+   "caja": 2,
+   "ultima": 1796169532408,
+   "aciertos": 3,
    "fallos": 0
   },
   "2x6": {
@@ -472,9 +472,9 @@
    "fallos": 0
   },
   "5x6": {
-   "caja": 2,
-   "ultima": 1792375870154,
-   "aciertos": 2,
+   "caja": 3,
+   "ultima": 1796169527074,
+   "aciertos": 3,
    "fallos": 0
   },
   "5x9": {
@@ -490,9 +490,9 @@
    "fallos": 0
   },
   "5x3": {
-   "caja": 2,
-   "ultima": 1792375913501,
-   "aciertos": 2,
+   "caja": 3,
+   "ultima": 1796169536425,
+   "aciertos": 3,
    "fallos": 0
   },
   "5x2": {
@@ -502,9 +502,9 @@
    "fallos": 0
   },
   "5x8": {
-   "caja": 2,
-   "ultima": 1792375884269,
-   "aciertos": 2,
+   "caja": 3,
+   "ultima": 1796169593770,
+   "aciertos": 3,
    "fallos": 0
   },
   "5x1": {
@@ -546,12 +546,12 @@
    "aciertos": 10
   },
   "2026-12-01": {
-   "preguntas": 1,
-   "aciertos": 1
+   "preguntas": 11,
+   "aciertos": 11
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1796169495630
+ "actualizado": 1796169624273
 }
