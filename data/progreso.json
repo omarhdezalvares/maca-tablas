@@ -124,10 +124,10 @@
    "fallos": 0
   },
   "1x5": {
-   "caja": 3,
-   "ultima": 1791605263951,
+   "caja": 1,
+   "ultima": 1796171272876,
    "aciertos": 2,
-   "fallos": 0
+   "fallos": 1
   },
   "1x7": {
    "caja": 4,
@@ -546,12 +546,12 @@
    "aciertos": 10
   },
   "2026-12-01": {
-   "preguntas": 22,
+   "preguntas": 23,
    "aciertos": 21
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1796171267127
+ "actualizado": 1796171276511
 }
