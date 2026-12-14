@@ -1,7 +1,7 @@
 {
  "version": 1,
  "nombre": "Macarita🌸",
- "estrellas": 626,
+ "estrellas": 636,
  "cajas": {
   "10x6": {
    "caja": 4,
@@ -184,63 +184,63 @@
    "fallos": 0
   },
   "4x4": {
-   "caja": 4,
-   "ultima": 1797209790794,
-   "aciertos": 9,
+   "caja": 5,
+   "ultima": 1797209892288,
+   "aciertos": 10,
    "fallos": 1
   },
   "4x8": {
-   "caja": 4,
-   "ultima": 1797209771061,
-   "aciertos": 10,
+   "caja": 5,
+   "ultima": 1797209918034,
+   "aciertos": 11,
    "fallos": 2
   },
   "4x5": {
    "caja": 5,
-   "ultima": 1797209830641,
-   "aciertos": 7,
+   "ultima": 1797209903519,
+   "aciertos": 8,
    "fallos": 0
   },
   "4x7": {
-   "caja": 2,
-   "ultima": 1797209811909,
-   "aciertos": 10,
+   "caja": 3,
+   "ultima": 1797209898352,
+   "aciertos": 11,
    "fallos": 0
   },
   "4x2": {
    "caja": 5,
-   "ultima": 1797209782627,
-   "aciertos": 8,
+   "ultima": 1797209928866,
+   "aciertos": 9,
    "fallos": 1
   },
   "4x9": {
-   "caja": 4,
-   "ultima": 1797209795509,
-   "aciertos": 9,
+   "caja": 5,
+   "ultima": 1797209908434,
+   "aciertos": 10,
    "fallos": 2
   },
   "4x3": {
-   "caja": 3,
-   "ultima": 1797209776862,
-   "aciertos": 9,
+   "caja": 4,
+   "ultima": 1797209925533,
+   "aciertos": 10,
    "fallos": 2
   },
   "4x1": {
    "caja": 5,
-   "ultima": 1797209877969,
-   "aciertos": 7,
+   "ultima": 1797209900901,
+   "aciertos": 8,
    "fallos": 0
   },
   "4x6": {
    "caja": 5,
-   "ultima": 1797209871870,
-   "aciertos": 9,
+   "ultima": 1797209911268,
+   "aciertos": 10,
    "fallos": 0
   },
   "4x10": {
    "caja": 5,
-   "ultima": 1797209839623,
-   "aciertos": 7,
+   "ultima": 1797209920750,
+   "aciertos": 8,
    "fallos": 0
   },
   "2x5": {
@@ -518,7 +518,8 @@
   3,
   1,
   7,
-  8
+  8,
+  4
  ],
  "racha": {
   "dias": 1,
@@ -550,12 +551,12 @@
    "aciertos": 33
   },
   "2026-12-13": {
-   "preguntas": 33,
-   "aciertos": 32
+   "preguntas": 43,
+   "aciertos": 42
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1797209878771
+ "actualizado": 1797209929669
 }
