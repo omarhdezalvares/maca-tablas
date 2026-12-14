@@ -1,7 +1,7 @@
 {
  "version": 1,
  "nombre": "Macarita🌸",
- "estrellas": 639,
+ "estrellas": 649,
  "cajas": {
   "10x6": {
    "caja": 4,
@@ -184,63 +184,63 @@
    "fallos": 0
   },
   "4x4": {
-   "caja": 1,
-   "ultima": 1797209963997,
-   "aciertos": 10,
+   "caja": 2,
+   "ultima": 1797210037825,
+   "aciertos": 11,
    "fallos": 2
   },
   "4x8": {
    "caja": 5,
-   "ultima": 1797209918034,
-   "aciertos": 11,
+   "ultima": 1797210055189,
+   "aciertos": 12,
    "fallos": 2
   },
   "4x5": {
    "caja": 5,
-   "ultima": 1797209903519,
-   "aciertos": 8,
+   "ultima": 1797210021677,
+   "aciertos": 9,
    "fallos": 0
   },
   "4x7": {
-   "caja": 3,
-   "ultima": 1797209898352,
-   "aciertos": 11,
+   "caja": 4,
+   "ultima": 1797210018692,
+   "aciertos": 12,
    "fallos": 0
   },
   "4x2": {
    "caja": 5,
-   "ultima": 1797209928866,
-   "aciertos": 9,
+   "ultima": 1797210032525,
+   "aciertos": 10,
    "fallos": 1
   },
   "4x9": {
    "caja": 5,
-   "ultima": 1797209908434,
-   "aciertos": 10,
+   "ultima": 1797210015344,
+   "aciertos": 11,
    "fallos": 2
   },
   "4x3": {
-   "caja": 4,
-   "ultima": 1797209925533,
-   "aciertos": 10,
+   "caja": 5,
+   "ultima": 1797210049289,
+   "aciertos": 11,
    "fallos": 2
   },
   "4x1": {
    "caja": 5,
-   "ultima": 1797209951515,
-   "aciertos": 9,
+   "ultima": 1797210007444,
+   "aciertos": 10,
    "fallos": 0
   },
   "4x6": {
    "caja": 5,
-   "ultima": 1797209943417,
-   "aciertos": 11,
+   "ultima": 1797210042540,
+   "aciertos": 12,
    "fallos": 0
   },
   "4x10": {
    "caja": 5,
-   "ultima": 1797209947982,
-   "aciertos": 9,
+   "ultima": 1797210024992,
+   "aciertos": 10,
    "fallos": 0
   },
   "2x5": {
@@ -551,12 +551,12 @@
    "aciertos": 33
   },
   "2026-12-13": {
-   "preguntas": 47,
-   "aciertos": 45
+   "preguntas": 57,
+   "aciertos": 55
   }
  },
  "records": {
   "contrarreloj": 13
  },
- "actualizado": 1797209975930
+ "actualizado": 1797210055992
 }
